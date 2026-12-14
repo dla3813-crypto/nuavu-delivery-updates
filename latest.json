@@ -1,26 +1,26 @@
 {
  "payload": {
   "app": "nuavu-delivery-distribution",
-  "version": "0.6.156",
-  "publishedAt": "2026-12-07T12:34:22+00:00",
+  "version": "0.6.157",
+  "publishedAt": "2026-12-14T14:06:02+00:00",
   "notes": [
-   "【변경】 이지어드민 주소 — 회수접수·교환 재발송 확인이 쓰는 고정 주소를 ka29.ezadmin.co.kr 로 바꾸고 앱 안의 옛 서버 주소를 없앴습니다. 주문 불러오기는 변동 없습니다",
-   "주문·발송 이력과 계정은 그대로 유지됩니다"
+   "【변경】 매칭 — 출고장·진행상황 컬러 칸에 「판매 옵션명/중국 발주 옵션」을 슬래시로 함께 적으면(Brown/咖啡色 · 紫色/Pink, 순서 무관) 판매 옵션명으로 주문과 자동 매칭합니다. 같은 상품에서 그 중국어 옵션만 적힌 행도 같은 옵션으로 묶습니다",
+   "저장해 둔 수동 매칭 · 주문 · 발송 이력 · 계정은 그대로 유지됩니다"
   ],
   "files": {
    "mac": {
-    "name": "NUAVU_Delay_v0.6.156_Aligo_Distribution_Mac.zip",
-    "url": "https://raw.githubusercontent.com/dla3813-crypto/nuavu-delivery-updates/main/releases/v0.6.156/NUAVU_Delay_v0.6.156_Aligo_Distribution_Mac.zip",
-    "sha256": "ce012637a74a6f116e1d4f00d4a3b44557afe7d5e6b73fda99dca81f1dfc8f48",
-    "size": 15984894
+    "name": "NUAVU_Delay_v0.6.157_Aligo_Distribution_Mac.zip",
+    "url": "https://raw.githubusercontent.com/dla3813-crypto/nuavu-delivery-updates/main/releases/v0.6.157/NUAVU_Delay_v0.6.157_Aligo_Distribution_Mac.zip",
+    "sha256": "d2765d9ef6ef243f24bc6c4f4ae848f8899171bb5f2bc9eabaaf3c495d1b7969",
+    "size": 16023067
    },
    "windows": {
-    "name": "NUAVU_Delay_v0.6.156_Aligo_Distribution_Windows.zip",
-    "url": "https://raw.githubusercontent.com/dla3813-crypto/nuavu-delivery-updates/main/releases/v0.6.156/NUAVU_Delay_v0.6.156_Aligo_Distribution_Windows.zip",
-    "sha256": "16ff8adc5c357d4e54115eac80c8f7edd438deca07f459bb05a5d2f19be02961",
-    "size": 14428130
+    "name": "NUAVU_Delay_v0.6.157_Aligo_Distribution_Windows.zip",
+    "url": "https://raw.githubusercontent.com/dla3813-crypto/nuavu-delivery-updates/main/releases/v0.6.157/NUAVU_Delay_v0.6.157_Aligo_Distribution_Windows.zip",
+    "sha256": "4a64e02fa6bfab26bdcf092b6dda52398f4a2a235ed454557e79cf632b105ef7",
+    "size": 14466350
    }
   }
  },
- "signature": "7a3588b14f64633d2580ad6c82201659c4438ab61080fd875df78721e21d4f362bd6f2c4928954297a1b3f2c3a674a2a6cb07b8cc20573fd228c67df72c28605"
+ "signature": "6482b9e86267aaa83206d09f4b8dcc7f0051f9c0dee3af78ed7325d2db4e07c284b8cd475639c9bfa18f9286728b1645760f274b723459151ce3ba7de868ef01"
 }
