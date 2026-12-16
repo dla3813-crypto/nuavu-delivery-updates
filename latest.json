@@ -1,26 +1,31 @@
 {
  "payload": {
   "app": "nuavu-delivery-distribution",
-  "version": "0.6.157",
-  "publishedAt": "2026-12-14T14:06:02+00:00",
+  "version": "0.6.158",
+  "publishedAt": "2026-12-16T18:27:57+00:00",
   "notes": [
-   "【변경】 매칭 — 출고장·진행상황 컬러 칸에 「판매 옵션명/중국 발주 옵션」을 슬래시로 함께 적으면(Brown/咖啡色 · 紫色/Pink, 순서 무관) 판매 옵션명으로 주문과 자동 매칭합니다. 같은 상품에서 그 중국어 옵션만 적힌 행도 같은 옵션으로 묶습니다",
-   "저장해 둔 수동 매칭 · 주문 · 발송 이력 · 계정은 그대로 유지됩니다"
+   "【수정】 지그재그 반품·교환 — 파트너센터 목록 화면이 바뀌어 반품체크의 지그재그 조회와 반품접수·수거완료가 멈추던 문제를 고쳤습니다",
+   "【변경】 안내 문자 — 배송지연·품절 안내·수동 작성·직접 번호 모두 발송 버튼을 누르면 작성창이 바로 닫히고, 확인과 발송 접수는 누른 순서대로 뒤에서 처리합니다 (메시지 없는 배송지연 안내 포함)",
+   "입력 오류·저장 실패는 「저장 실패」 창에 남고 그 건은 발송되지 않습니다. 「저장 중 N건」이 사라질 때까지 앱을 끄지 마세요",
+   "【변경】 수동매칭 필요 — [연결]을 누르면 그 줄이 바로 사라지고 저장은 뒤에서. 잇달아 눌러도 앞 연결을 덮어쓰지 않습니다",
+   "【개선】 대기 중 CPU 사용량을 줄였습니다 (주기 확인을 읽기 전용 캐시로 · 60초 동안 건드리지 않으면 화면 움직임 멈춤)",
+   "【변경】 바탕화면 백업을 iCloud 동기화 제외 폴더(이맥백업-장치번호.nosync)에 저장합니다. 예전 폴더는 그대로 남습니다",
+   "저장해 둔 주문 · 발송 이력 · 수동 매칭 · 계정은 그대로 유지됩니다"
   ],
   "files": {
    "mac": {
-    "name": "NUAVU_Delay_v0.6.157_Aligo_Distribution_Mac.zip",
-    "url": "https://raw.githubusercontent.com/dla3813-crypto/nuavu-delivery-updates/main/releases/v0.6.157/NUAVU_Delay_v0.6.157_Aligo_Distribution_Mac.zip",
-    "sha256": "d2765d9ef6ef243f24bc6c4f4ae848f8899171bb5f2bc9eabaaf3c495d1b7969",
-    "size": 16023067
+    "name": "NUAVU_Delay_v0.6.158_Aligo_Distribution_Mac.zip",
+    "url": "https://raw.githubusercontent.com/dla3813-crypto/nuavu-delivery-updates/main/releases/v0.6.158/NUAVU_Delay_v0.6.158_Aligo_Distribution_Mac.zip",
+    "sha256": "422be3f5106642acb3ef5a89385e88c21921baa3fdfe9a529dc9c692d041faed",
+    "size": 16096144
    },
    "windows": {
-    "name": "NUAVU_Delay_v0.6.157_Aligo_Distribution_Windows.zip",
-    "url": "https://raw.githubusercontent.com/dla3813-crypto/nuavu-delivery-updates/main/releases/v0.6.157/NUAVU_Delay_v0.6.157_Aligo_Distribution_Windows.zip",
-    "sha256": "4a64e02fa6bfab26bdcf092b6dda52398f4a2a235ed454557e79cf632b105ef7",
-    "size": 14466350
+    "name": "NUAVU_Delay_v0.6.158_Aligo_Distribution_Windows.zip",
+    "url": "https://raw.githubusercontent.com/dla3813-crypto/nuavu-delivery-updates/main/releases/v0.6.158/NUAVU_Delay_v0.6.158_Aligo_Distribution_Windows.zip",
+    "sha256": "f99c6d5664934cbb4e7bb4721b9941bababcf8ba08f801d685ad56f1018f07b1",
+    "size": 14539631
    }
   }
  },
- "signature": "6482b9e86267aaa83206d09f4b8dcc7f0051f9c0dee3af78ed7325d2db4e07c284b8cd475639c9bfa18f9286728b1645760f274b723459151ce3ba7de868ef01"
+ "signature": "6888a664599d7f9fc6d992fcf20757a8a20fcc3c6daa70425d9818782fc53158c413e3fd6a2c28d22a6c89287d95dce15aa784ca65391fb58f44a1d5d84f8103"
 }
